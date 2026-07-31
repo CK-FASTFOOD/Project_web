@@ -1,0 +1,266 @@
+/* FONT */
+@import 'https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ChulabhornLikitText/ChulabhornLikitText.css';
+/* --END-- */
+
+/* --กำหนดขนาดหน้าจอ+มือถือ-- */
+@media (max-width: 768px) {
+  .homepage {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* --END-- */
+
+/*---------------------------- UNIVERSAL ----------------------------*/
+*{
+  font-family: 'ChulabhornLikitText', sans-serif;
+  overflow-x: hidden;
+
+}
+/* --END-- */
+
+/*เพิ่มเติม logo*/
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 1.5rem;
+}
+.logo-img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+}
+/* --END-- */
+
+/*พื้นหลัง*/
+body {
+  margin: 0px;
+  background-color: #f3f9ff;
+}
+main{
+  margin: 10px;
+}
+footer{
+  margin: 10px;
+}
+/* --END-- */
+
+/*---------------------------- INDEX ----------------------------*/
+
+/*<!-- 1. NAVBAR -->*/
+header, .header-container {
+  position: sticky;
+  background-color: peachpuff;
+  }
+.homepage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: auto;
+  max-width: 100%;
+  padding: 1rem 4rem;
+}
+.home{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+ul.home {
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  margin-right: 4rem; 
+}
+a:hover {
+  color: #ec5909;
+}
+/* --END-- */
+
+/*<!-- 2. Hero Section -->*/
+.hero-content{
+  display: flex;
+  flex-direction: column;
+}
+.hero-content h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.hero-section {
+  flex-direction: column;
+  text-align: center;
+}
+.hero-image img {
+  max-width: 95%;
+  border-radius: 30px;
+  margin-left: 1.5rem;
+  margin-top: 1rem;
+}
+.btn{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #d4a114;
+  color: whitesmoke;
+  text-align: center;
+}
+.btn:hover {
+  background-color: rgb(0, 95, 0);
+}
+/* --END-- */
+
+/*<!-- 3. Features Section -->*/
+.features-grid {
+  display: grid;
+  flex-direction: row;
+  grid-template-columns: 1fr;
+  width: 100%;
+}
+.feature-card {
+  align-items: center;
+  font-size: 18.5px;
+}
+.feature-icon {
+  max-width: 50%;
+  max-height: 50%;
+  object-fit: cover;
+  display: block;
+  align-items: center;
+}
+/* --END-- */
+
+/*<!-- 4. Testimonials Section -->*/
+.profile-img{
+  width: 30%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+/* --END-- */
+
+/*<!-- 5. CTA Section -->*/
+.cta-Section{
+  display: flex;
+  flex-direction: column;
+}  
+/* --END-- */
+
+/*---------------------------- MENU ----------------------------*/
+/*<!-- 2. Page Header -->*/
+.page-header{
+      margin: 5px;
+}
+/* --END-- */
+
+/*<!-- id menu-contact -->*/
+#menu-contact{
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #d4a114;
+  color: whitesmoke;
+  border-radius: 5px;
+}
+#menu-contact:hover{
+    background-color: rgb(0, 95, 0);
+}
+/* --END-- */
+
+/*<!-- 3. Product Grid Section -->*/
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.product-card {
+  background: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px black;
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px black;
+}
+.product-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+}
+.product-info {
+  padding: 1.5rem;
+}
+.product-price {
+  color: black;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+/* --END-- */
+
+/*<!-- 4. Promotion Banner -->*/
+.promo-banner {
+  background-color: crimson;
+  color: whitesmoke;
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+/* --END-- */
+
+/*---------------------------- CONTACT ----------------------------*/
+/* --- 4. Contact Form --- */
+.contact-form {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #ece3e3;
+  border-radius: 8px;
+}
+.contact-form h2 {
+  color: #1e293b;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #334155;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  background-color: #dae1e7;
+  border-radius: 5px;
+  color: black;
+  box-sizing: border-box;
+}
+.btn-cta {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #1e293b;
+  color: whitesmoke;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.btn-cta:hover {
+  background-color: rgb(0, 95, 0);
+}
+/* --END-- */
